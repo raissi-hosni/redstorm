@@ -1,0 +1,6 @@
+podman run -d \
+  --name redstorm-mongo \
+  -p 27017:27017 \
+  -v redstorm_mongo_data:/data/db \
+  docker.io/library/mongo:6
+

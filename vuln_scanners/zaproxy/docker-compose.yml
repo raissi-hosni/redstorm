@@ -1,0 +1,8 @@
+version: "3.9"
+services:
+  zap:
+    build: .
+    image: redstorm/zap
+    volumes:
+      - ./reports:/app/reports
+    command: ["https://example.com"]

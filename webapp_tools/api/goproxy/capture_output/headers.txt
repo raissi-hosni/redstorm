@@ -1,0 +1,1379 @@
+
+================================================================================
+TIMESTAMP: 2025-08-23 03:33:30.686
+URL: http://orange.com/
+--------------------------------------------------------------------------------
+REQUEST HEADERS:
+Accept-Encoding: gzip, deflate
+Connection: keep-alive
+Upgrade-Insecure-Requests: 1
+Priority: u=0, i
+User-Agent: Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8
+Accept-Language: en-US,en;q=0.5
+
+================================================================================
+
+
+================================================================================
+TIMESTAMP: 2025-08-23 03:33:31.013
+URL: http://orange.com/
+--------------------------------------------------------------------------------
+REQUEST HEADERS:
+Upgrade-Insecure-Requests: 1
+Priority: u=0, i
+User-Agent: Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8
+Accept-Language: en-US,en;q=0.5
+
+RESPONSE HEADERS:
+Content-Length: 0
+Location: https://orange.com:443/
+
+================================================================================
+
+
+================================================================================
+TIMESTAMP: 2025-08-23 03:33:31.420
+URL: https://orange.com:443/
+--------------------------------------------------------------------------------
+REQUEST HEADERS:
+User-Agent: Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8
+Accept-Language: en-US,en;q=0.5
+Upgrade-Insecure-Requests: 1
+Sec-Fetch-Dest: document
+Sec-Fetch-Site: none
+Priority: u=0, i
+Accept-Encoding: gzip, deflate, br, zstd
+Connection: keep-alive
+Sec-Fetch-Mode: navigate
+Sec-Fetch-User: ?1
+
+================================================================================
+
+
+================================================================================
+TIMESTAMP: 2025-08-23 03:33:31.733
+URL: https://orange.com:443/
+--------------------------------------------------------------------------------
+REQUEST HEADERS:
+Sec-Fetch-Dest: document
+Sec-Fetch-Site: none
+Priority: u=0, i
+Sec-Fetch-Mode: navigate
+Sec-Fetch-User: ?1
+User-Agent: Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8
+Accept-Language: en-US,en;q=0.5
+Upgrade-Insecure-Requests: 1
+
+RESPONSE HEADERS:
+Location: https://www.orange.com/
+Content-Length: 0
+
+================================================================================
+
+
+================================================================================
+TIMESTAMP: 2025-08-23 03:33:32.170
+URL: https://www.orange.com:443/
+--------------------------------------------------------------------------------
+REQUEST HEADERS:
+User-Agent: Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0
+Accept-Language: en-US,en;q=0.5
+Connection: keep-alive
+Sec-Fetch-Site: none
+Sec-Fetch-User: ?1
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8
+Accept-Encoding: gzip, deflate, br, zstd
+Upgrade-Insecure-Requests: 1
+Sec-Fetch-Dest: document
+Sec-Fetch-Mode: navigate
+Priority: u=0, i
+
+================================================================================
+
+
+================================================================================
+TIMESTAMP: 2025-08-23 03:33:32.441
+URL: https://www.orange.com:443/
+--------------------------------------------------------------------------------
+REQUEST HEADERS:
+Accept-Language: en-US,en;q=0.5
+Sec-Fetch-Site: none
+Sec-Fetch-User: ?1
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8
+Upgrade-Insecure-Requests: 1
+Sec-Fetch-Dest: document
+Sec-Fetch-Mode: navigate
+Priority: u=0, i
+User-Agent: Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0
+
+RESPONSE HEADERS:
+Content-Language: en
+Cache-Control: no-cache
+Vary: Accept-Encoding
+Via: 1.1 varnish (Varnish/6.5)
+X-Xss-Protection: 1; mode=block
+Content-Type: text/html; charset=utf-8
+Expires: Sun, 19 Nov 1978 05:00:00 GMT
+Age: 0
+Strict-Transport-Security: max-age=31536000
+Server: nginx
+Location: https://www.orange.com/en
+Content-Security-Policy: frame-ancestors 'self' *.multimediabs.com *.orange.com *.orange-business.com
+X-Frame-Options: sameorigin always
+X-Content-Type-Options: nosniff
+Date: Sat, 23 Aug 2025 07:33:32 GMT
+X-Drupal-Route-Normalizer: 1
+X-Varnish: 273662531
+X-Cache: MISS
+
+================================================================================
+
+
+================================================================================
+TIMESTAMP: 2025-08-23 03:33:32.709
+URL: https://www.orange.com:443/en
+--------------------------------------------------------------------------------
+REQUEST HEADERS:
+Sec-Fetch-Site: none
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8
+Accept-Language: en-US,en;q=0.5
+Connection: keep-alive
+Upgrade-Insecure-Requests: 1
+Sec-Fetch-User: ?1
+Priority: u=0, i
+User-Agent: Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0
+Accept-Encoding: gzip, deflate, br, zstd
+Sec-Fetch-Dest: document
+Sec-Fetch-Mode: navigate
+
+================================================================================
+
+
+================================================================================
+TIMESTAMP: 2025-08-23 03:33:32.758
+URL: https://www.orange.com:443/en
+--------------------------------------------------------------------------------
+REQUEST HEADERS:
+Upgrade-Insecure-Requests: 1
+Sec-Fetch-User: ?1
+Priority: u=0, i
+User-Agent: Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0
+Sec-Fetch-Dest: document
+Sec-Fetch-Mode: navigate
+Sec-Fetch-Site: none
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8
+Accept-Language: en-US,en;q=0.5
+
+RESPONSE HEADERS:
+Content-Language: en
+Content-Security-Policy: frame-ancestors 'self' *.multimediabs.com *.orange.com *.orange-business.com
+X-Frame-Options: sameorigin always
+Cache-Control: max-age=900, public
+X-Drupal-Dynamic-Cache: UNCACHEABLE
+Expires: Sun, 19 Nov 1978 05:00:00 GMT
+Last-Modified: Sat, 23 Aug 2025 06:08:06 GMT
+X-Drupal-Cache: HIT
+Etag: W/"1755929286"
+Vary: Cookie, Accept-Encoding
+X-Xss-Protection: 1; mode=block
+Content-Type: text/html; charset=UTF-8
+X-Varnish: 267305843 273404038
+Age: 624
+X-Cache: HIT
+Strict-Transport-Security: max-age=31536000
+Via: 1.1 varnish (Varnish/6.5)
+Accept-Ranges: bytes
+X-Content-Type-Options: nosniff
+Server: nginx
+Date: Sat, 23 Aug 2025 06:08:07 GMT
+
+================================================================================
+
+
+================================================================================
+TIMESTAMP: 2025-08-23 03:33:33.085
+URL: https://www.orange.com:443/sites/orangecom/files/css/css_w_GuIZbeibhlPpjr4tYYL5IzMul97CKIDoCwJb3NXVA.css?delta=1&language=en&theme=theme_boosted&include=eJxtj1GOwyAMRC9Ew5GQgVHCFjDCTtXcfkmitFV3fyzP2J4HTN6FO2JS7pY_xKQoLZNCzKftPLMoogucMzWB2Ff3_6KSF7uXY1zYp4xxXR_oipP5bU5zZk_ZyDYSivUkMLqg4Aq158JNdMupziZwh419bZQn-qHngVIKLieFo1hStX-tC7NPKke41vGoeKrd1e1SBlWTbg7FD3KgpomradRp7tQWucBvZ1prW31OsiAe6RhZIo3C3b7b8ZLxl1-w1JgF
+--------------------------------------------------------------------------------
+REQUEST HEADERS:
+Sec-Fetch-Dest: style
+Sec-Fetch-Site: same-origin
+Priority: u=2
+Accept-Language: en-US,en;q=0.5
+Accept-Encoding: gzip, deflate, br, zstd
+Referer: https://www.orange.com/en
+Sec-Fetch-Mode: no-cors
+User-Agent: Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0
+Accept: text/css,*/*;q=0.1
+Connection: keep-alive
+
+================================================================================
+
+
+================================================================================
+TIMESTAMP: 2025-08-23 03:33:33.129
+URL: https://www.orange.com:443/sites/orangecom/files/js/js_MjYOTjf2YLVoBiB4i5JfcqVZFOYhNLkfNd6D6n5UIus.js?scope=header&delta=0&language=en&theme=theme_boosted&include=eJx1kOsOwyAIhV-oK49kqEXrimKUJtvbz667tLv8gQN8ORAEB2NnGoNKMYNIVRqNFWbMlSq8VCe_QMWhwhruYyXksETY6f6R_869xk4nivT0BM8yIJ-qXjkk33kRz9Q2eVjZQ4m-xzNeNnO0hoOSwTGGBN-tfjO-w45Dbvtm2BcHoEhScS5YgpC0YCI1lbDYyeCiYiVmJqWP260kJ0VN5mV7CeVCtWa0M7xlO6rRNxXolQE
+--------------------------------------------------------------------------------
+REQUEST HEADERS:
+User-Agent: Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0
+Accept: */*
+Connection: keep-alive
+Sec-Fetch-Mode: no-cors
+Sec-Fetch-Site: same-origin
+Accept-Language: en-US,en;q=0.5
+Accept-Encoding: gzip, deflate, br, zstd
+Referer: https://www.orange.com/en
+Sec-Fetch-Dest: script
+Priority: u=2
+
+================================================================================
+
+
+================================================================================
+TIMESTAMP: 2025-08-23 03:33:33.210
+URL: https://www.orange.com:443/modules/contrib/google_tag/js/gtag.js?t1amnp
+--------------------------------------------------------------------------------
+REQUEST HEADERS:
+Referer: https://www.orange.com/en
+Sec-Fetch-Dest: script
+Sec-Fetch-Mode: no-cors
+User-Agent: Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0
+Accept: */*
+Accept-Language: en-US,en;q=0.5
+Sec-Fetch-Site: same-origin
+Accept-Encoding: gzip, deflate, br, zstd
+Connection: keep-alive
+
+================================================================================
+
+
+================================================================================
+TIMESTAMP: 2025-08-23 03:33:33.261
+URL: https://www.orange.com:443/sites/orangecom/files/css/css_w_GuIZbeibhlPpjr4tYYL5IzMul97CKIDoCwJb3NXVA.css?delta=1&language=en&theme=theme_boosted&include=eJxtj1GOwyAMRC9Ew5GQgVHCFjDCTtXcfkmitFV3fyzP2J4HTN6FO2JS7pY_xKQoLZNCzKftPLMoogucMzWB2Ff3_6KSF7uXY1zYp4xxXR_oipP5bU5zZk_ZyDYSivUkMLqg4Aq158JNdMupziZwh419bZQn-qHngVIKLieFo1hStX-tC7NPKke41vGoeKrd1e1SBlWTbg7FD3KgpomradRp7tQWucBvZ1prW31OsiAe6RhZIo3C3b7b8ZLxl1-w1JgF
+--------------------------------------------------------------------------------
+REQUEST HEADERS:
+Sec-Fetch-Site: same-origin
+Priority: u=2
+Accept-Language: en-US,en;q=0.5
+Referer: https://www.orange.com/en
+Sec-Fetch-Mode: no-cors
+User-Agent: Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0
+Accept: text/css,*/*;q=0.1
+Sec-Fetch-Dest: style
+
+RESPONSE HEADERS:
+Server: nginx
+Date: Sat, 23 Aug 2025 07:29:03 GMT
+Vary: Accept-Encoding
+X-Varnish: 267305846 273436010
+Age: 269
+Content-Security-Policy: frame-ancestors 'self' *.multimediabs.com *.orange.com *.orange-business.com
+Etag: W/"68a5c696-9f86e"
+X-Cache: HIT
+Accept-Ranges: bytes
+X-Xss-Protection: 1; mode=block
+X-Frame-Options: sameorigin always
+Last-Modified: Wed, 20 Aug 2025 12:59:02 GMT
+Content-Type: text/css
+Via: 1.1 varnish (Varnish/6.5)
+Strict-Transport-Security: max-age=31536000
+X-Content-Type-Options: nosniff
+
+================================================================================
+
+
+================================================================================
+TIMESTAMP: 2025-08-23 03:33:33.299
+URL: https://www.orange.com:443/sites/orangecom/files/js/js_i7rIDvSJR74ID6NiH5_CQNBvsF8kyKBJ03V3JD-XMyc.js?scope=footer&delta=0&language=en&theme=theme_boosted&include=eJx1kOsOwyAIhV-oK49kqEXrimKUJtvbz667tLv8gQN8ORAEB2NnGoNKMYNIVRqNFWbMlSq8VCe_QMWhwhruYyXksETY6f6R_869xk4nivT0BM8yIJ-qXjkk33kRz9Q2eVjZQ4m-xzNeNnO0hoOSwTGGBN-tfjO-w45Dbvtm2BcHoEhScS5YgpC0YCI1lbDYyeCiYiVmJqWP260kJ0VN5mV7CeVCtWa0M7xlO6rRNxXolQE
+--------------------------------------------------------------------------------
+REQUEST HEADERS:
+Sec-Fetch-Mode: no-cors
+Sec-Fetch-Site: same-origin
+Accept-Encoding: gzip, deflate, br, zstd
+Referer: https://www.orange.com/en
+User-Agent: Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0
+Accept: */*
+Accept-Language: en-US,en;q=0.5
+Connection: keep-alive
+Sec-Fetch-Dest: script
+
+================================================================================
+
+
+================================================================================
+TIMESTAMP: 2025-08-23 03:33:33.375
+URL: https://www.orange.com:443/themes/theme_boosted/js/didomi.js
+--------------------------------------------------------------------------------
+REQUEST HEADERS:
+Accept-Encoding: gzip, deflate, br, zstd
+Sec-Fetch-Site: same-origin
+User-Agent: Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0
+Accept-Language: en-US,en;q=0.5
+Connection: keep-alive
+Referer: https://www.orange.com/en
+Sec-Fetch-Dest: script
+Sec-Fetch-Mode: no-cors
+Accept: */*
+
+================================================================================
+
+
+================================================================================
+TIMESTAMP: 2025-08-23 03:33:33.440
+URL: https://www.orange.com:443/sites/orangecom/files/js/js_MjYOTjf2YLVoBiB4i5JfcqVZFOYhNLkfNd6D6n5UIus.js?scope=header&delta=0&language=en&theme=theme_boosted&include=eJx1kOsOwyAIhV-oK49kqEXrimKUJtvbz667tLv8gQN8ORAEB2NnGoNKMYNIVRqNFWbMlSq8VCe_QMWhwhruYyXksETY6f6R_869xk4nivT0BM8yIJ-qXjkk33kRz9Q2eVjZQ4m-xzNeNnO0hoOSwTGGBN-tfjO-w45Dbvtm2BcHoEhScS5YgpC0YCI1lbDYyeCiYiVmJqWP260kJ0VN5mV7CeVCtWa0M7xlO6rRNxXolQE
+--------------------------------------------------------------------------------
+REQUEST HEADERS:
+User-Agent: Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0
+Accept: */*
+Sec-Fetch-Mode: no-cors
+Sec-Fetch-Site: same-origin
+Accept-Language: en-US,en;q=0.5
+Referer: https://www.orange.com/en
+Sec-Fetch-Dest: script
+Priority: u=2
+
+RESPONSE HEADERS:
+Strict-Transport-Security: max-age=31536000
+Date: Sat, 23 Aug 2025 07:25:45 GMT
+Age: 467
+Accept-Ranges: bytes
+X-Xss-Protection: 1; mode=block
+Content-Type: application/javascript
+X-Varnish: 265351231 270285579
+Server: nginx
+Etag: W/"68a5c63a-17131"
+Vary: Accept-Encoding
+Via: 1.1 varnish (Varnish/6.5)
+X-Frame-Options: sameorigin always
+X-Content-Type-Options: nosniff
+Last-Modified: Wed, 20 Aug 2025 12:57:30 GMT
+X-Cache: HIT
+Content-Security-Policy: frame-ancestors 'self' *.multimediabs.com *.orange.com *.orange-business.com
+
+================================================================================
+
+
+================================================================================
+TIMESTAMP: 2025-08-23 03:33:33.463
+URL: https://www.orange.com:443/modules/contrib/google_tag/js/gtag.js?t1amnp
+--------------------------------------------------------------------------------
+REQUEST HEADERS:
+Accept-Language: en-US,en;q=0.5
+Sec-Fetch-Site: same-origin
+Referer: https://www.orange.com/en
+Sec-Fetch-Dest: script
+Sec-Fetch-Mode: no-cors
+User-Agent: Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0
+Accept: */*
+
+RESPONSE HEADERS:
+Etag: W/"68a58bdf-4aa"
+X-Varnish: 267305850 270612028
+Via: 1.1 varnish (Varnish/6.5)
+Accept-Ranges: bytes
+Strict-Transport-Security: max-age=31536000
+Server: nginx
+Content-Type: application/javascript
+X-Cache: HIT
+Content-Security-Policy: frame-ancestors 'self' *.multimediabs.com *.orange.com *.orange-business.com
+X-Xss-Protection: 1; mode=block
+X-Content-Type-Options: nosniff
+Age: 843
+Date: Sat, 23 Aug 2025 07:19:30 GMT
+Last-Modified: Wed, 20 Aug 2025 08:48:31 GMT
+Vary: Accept-Encoding
+X-Frame-Options: sameorigin always
+
+================================================================================
+
+
+================================================================================
+TIMESTAMP: 2025-08-23 03:33:33.518
+URL: https://www.orange.com:443/sites/orangecom/files/css/css_V7DP9WHtx6JW-tEe6TrZLUKXzQKy3avGZSvGfsydCP4.css?delta=0&language=en&theme=theme_boosted&include=eJxtj1GOwyAMRC9Ew5GQgVHCFjDCTtXcfkmitFV3fyzP2J4HTN6FO2JS7pY_xKQoLZNCzKftPLMoogucMzWB2Ff3_6KSF7uXY1zYp4xxXR_oipP5bU5zZk_ZyDYSivUkMLqg4Aq158JNdMupziZwh419bZQn-qHngVIKLieFo1hStX-tC7NPKke41vGoeKrd1e1SBlWTbg7FD3KgpomradRp7tQWucBvZ1prW31OsiAe6RhZIo3C3b7b8ZLxl1-w1JgF
+--------------------------------------------------------------------------------
+REQUEST HEADERS:
+Accept-Encoding: gzip, deflate, br, zstd
+Connection: keep-alive
+Sec-Fetch-Dest: style
+Sec-Fetch-Site: same-origin
+Priority: u=2
+User-Agent: Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0
+Accept: text/css,*/*;q=0.1
+Accept-Language: en-US,en;q=0.5
+Referer: https://www.orange.com/en
+Sec-Fetch-Mode: no-cors
+
+================================================================================
+
+
+================================================================================
+TIMESTAMP: 2025-08-23 03:33:33.589
+URL: https://www.orange.com:443/sites/orangecom/files/js/js_i7rIDvSJR74ID6NiH5_CQNBvsF8kyKBJ03V3JD-XMyc.js?scope=footer&delta=0&language=en&theme=theme_boosted&include=eJx1kOsOwyAIhV-oK49kqEXrimKUJtvbz667tLv8gQN8ORAEB2NnGoNKMYNIVRqNFWbMlSq8VCe_QMWhwhruYyXksETY6f6R_869xk4nivT0BM8yIJ-qXjkk33kRz9Q2eVjZQ4m-xzNeNnO0hoOSwTGGBN-tfjO-w45Dbvtm2BcHoEhScS5YgpC0YCI1lbDYyeCiYiVmJqWP260kJ0VN5mV7CeVCtWa0M7xlO6rRNxXolQE
+--------------------------------------------------------------------------------
+REQUEST HEADERS:
+Accept: */*
+Accept-Language: en-US,en;q=0.5
+Sec-Fetch-Dest: script
+Sec-Fetch-Mode: no-cors
+Sec-Fetch-Site: same-origin
+Referer: https://www.orange.com/en
+User-Agent: Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0
+
+RESPONSE HEADERS:
+Vary: Accept-Encoding
+Via: 1.1 varnish (Varnish/6.5)
+Strict-Transport-Security: max-age=31536000
+X-Varnish: 273662537 269635082
+Accept-Ranges: bytes
+Server: nginx
+Last-Modified: Wed, 20 Aug 2025 12:57:34 GMT
+Content-Type: application/javascript
+Content-Security-Policy: frame-ancestors 'self' *.multimediabs.com *.orange.com *.orange-business.com
+X-Xss-Protection: 1; mode=block
+X-Frame-Options: sameorigin always
+Age: 417
+X-Cache: HIT
+X-Content-Type-Options: nosniff
+Date: Sat, 23 Aug 2025 07:26:36 GMT
+Etag: W/"68a5c63e-47d8"
+
+================================================================================
+
+
+================================================================================
+TIMESTAMP: 2025-08-23 03:33:33.590
+URL: https://www.orange.com:443/themes/theme_boosted/js/didomi.js
+--------------------------------------------------------------------------------
+REQUEST HEADERS:
+Referer: https://www.orange.com/en
+Sec-Fetch-Dest: script
+Sec-Fetch-Mode: no-cors
+Accept: */*
+Sec-Fetch-Site: same-origin
+User-Agent: Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0
+Accept-Language: en-US,en;q=0.5
+
+RESPONSE HEADERS:
+Strict-Transport-Security: max-age=31536000
+X-Xss-Protection: 1; mode=block
+X-Frame-Options: sameorigin always
+Content-Type: application/javascript
+Vary: Accept-Encoding
+X-Varnish: 271406481 267305513
+Content-Security-Policy: frame-ancestors 'self' *.multimediabs.com *.orange.com *.orange-business.com
+Date: Sat, 23 Aug 2025 07:31:25 GMT
+Etag: W/"68a58be1-b5b"
+Age: 128
+Last-Modified: Wed, 20 Aug 2025 08:48:33 GMT
+Accept-Ranges: bytes
+X-Content-Type-Options: nosniff
+Server: nginx
+Via: 1.1 varnish (Varnish/6.5)
+X-Cache: HIT
+
+================================================================================
+
+
+================================================================================
+TIMESTAMP: 2025-08-23 03:33:33.615
+URL: https://www.orange.com:443/sites/orangecom/files/css/css_V7DP9WHtx6JW-tEe6TrZLUKXzQKy3avGZSvGfsydCP4.css?delta=0&language=en&theme=theme_boosted&include=eJxtj1GOwyAMRC9Ew5GQgVHCFjDCTtXcfkmitFV3fyzP2J4HTN6FO2JS7pY_xKQoLZNCzKftPLMoogucMzWB2Ff3_6KSF7uXY1zYp4xxXR_oipP5bU5zZk_ZyDYSivUkMLqg4Aq158JNdMupziZwh419bZQn-qHngVIKLieFo1hStX-tC7NPKke41vGoeKrd1e1SBlWTbg7FD3KgpomradRp7tQWucBvZ1prW31OsiAe6RhZIo3C3b7b8ZLxl1-w1JgF
+--------------------------------------------------------------------------------
+REQUEST HEADERS:
+Accept-Language: en-US,en;q=0.5
+Referer: https://www.orange.com/en
+Sec-Fetch-Mode: no-cors
+Sec-Fetch-Dest: style
+Sec-Fetch-Site: same-origin
+Priority: u=2
+User-Agent: Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0
+Accept: text/css,*/*;q=0.1
+
+RESPONSE HEADERS:
+Content-Security-Policy: frame-ancestors 'self' *.multimediabs.com *.orange.com *.orange-business.com
+X-Frame-Options: sameorigin always
+X-Content-Type-Options: nosniff
+Last-Modified: Wed, 20 Aug 2025 13:07:56 GMT
+Age: 269
+Date: Sat, 23 Aug 2025 07:29:03 GMT
+Etag: W/"68a5c8ac-3696"
+Via: 1.1 varnish (Varnish/6.5)
+X-Xss-Protection: 1; mode=block
+Server: nginx
+Content-Type: text/css
+X-Varnish: 267305852 265350491
+X-Cache: HIT
+Strict-Transport-Security: max-age=31536000
+Vary: Accept-Encoding
+Accept-Ranges: bytes
+
+================================================================================
+
+
+================================================================================
+TIMESTAMP: 2025-08-23 03:33:33.850
+URL: https://www.orange.com:443/modules/contrib/google_tag/js/gtm.js?t1amnp
+--------------------------------------------------------------------------------
+REQUEST HEADERS:
+Connection: keep-alive
+Referer: https://www.orange.com/en
+Sec-Fetch-Dest: script
+Sec-Fetch-Mode: no-cors
+Accept: */*
+Sec-Fetch-Site: same-origin
+User-Agent: Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0
+Accept-Language: en-US,en;q=0.5
+Accept-Encoding: gzip, deflate, br, zstd
+
+================================================================================
+
+
+================================================================================
+TIMESTAMP: 2025-08-23 03:33:33.897
+URL: https://www.orange.com:443/modules/contrib/google_tag/js/gtm.js?t1amnp
+--------------------------------------------------------------------------------
+REQUEST HEADERS:
+Sec-Fetch-Mode: no-cors
+Accept: */*
+Sec-Fetch-Site: same-origin
+User-Agent: Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0
+Accept-Language: en-US,en;q=0.5
+Referer: https://www.orange.com/en
+Sec-Fetch-Dest: script
+
+RESPONSE HEADERS:
+Date: Sat, 23 Aug 2025 07:19:30 GMT
+Age: 843
+Via: 1.1 varnish (Varnish/6.5)
+Content-Security-Policy: frame-ancestors 'self' *.multimediabs.com *.orange.com *.orange-business.com
+Strict-Transport-Security: max-age=31536000
+Content-Type: application/javascript
+X-Cache: HIT
+X-Xss-Protection: 1; mode=block
+Server: nginx
+Last-Modified: Wed, 20 Aug 2025 08:48:31 GMT
+Etag: W/"68a58bdf-4cb"
+Accept-Ranges: bytes
+X-Frame-Options: sameorigin always
+X-Content-Type-Options: nosniff
+Vary: Accept-Encoding
+X-Varnish: 273492973 270115233
+
+================================================================================
+
+
+================================================================================
+TIMESTAMP: 2025-08-23 03:33:34.023
+URL: https://www.orange.com:443/sites/orangecom/files/js/js_7IKK-uBaySYdxtf5zYMpNDB-EE2nOcCdESRpEbilZ3E.js?scope=footer&delta=2&language=en&theme=theme_boosted&include=eJx1kOsOwyAIhV-oK49kqEXrimKUJtvbz667tLv8gQN8ORAEB2NnGoNKMYNIVRqNFWbMlSq8VCe_QMWhwhruYyXksETY6f6R_869xk4nivT0BM8yIJ-qXjkk33kRz9Q2eVjZQ4m-xzNeNnO0hoOSwTGGBN-tfjO-w45Dbvtm2BcHoEhScS5YgpC0YCI1lbDYyeCiYiVmJqWP260kJ0VN5mV7CeVCtWa0M7xlO6rRNxXolQE
+--------------------------------------------------------------------------------
+REQUEST HEADERS:
+Accept: */*
+Referer: https://www.orange.com/en
+Sec-Fetch-Dest: script
+Sec-Fetch-Mode: no-cors
+User-Agent: Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0
+Accept-Language: en-US,en;q=0.5
+Accept-Encoding: gzip, deflate, br, zstd
+Connection: keep-alive
+Sec-Fetch-Site: same-origin
+
+================================================================================
+
+
+================================================================================
+TIMESTAMP: 2025-08-23 03:33:34.078
+URL: https://www.orange.com:443/sites/orangecom/files/js/js_7IKK-uBaySYdxtf5zYMpNDB-EE2nOcCdESRpEbilZ3E.js?scope=footer&delta=2&language=en&theme=theme_boosted&include=eJx1kOsOwyAIhV-oK49kqEXrimKUJtvbz667tLv8gQN8ORAEB2NnGoNKMYNIVRqNFWbMlSq8VCe_QMWhwhruYyXksETY6f6R_869xk4nivT0BM8yIJ-qXjkk33kRz9Q2eVjZQ4m-xzNeNnO0hoOSwTGGBN-tfjO-w45Dbvtm2BcHoEhScS5YgpC0YCI1lbDYyeCiYiVmJqWP260kJ0VN5mV7CeVCtWa0M7xlO6rRNxXolQE
+--------------------------------------------------------------------------------
+REQUEST HEADERS:
+Sec-Fetch-Mode: no-cors
+User-Agent: Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0
+Accept-Language: en-US,en;q=0.5
+Sec-Fetch-Site: same-origin
+Accept: */*
+Referer: https://www.orange.com/en
+Sec-Fetch-Dest: script
+
+RESPONSE HEADERS:
+X-Content-Type-Options: nosniff
+Via: 1.1 varnish (Varnish/6.5)
+Content-Type: application/javascript
+X-Frame-Options: sameorigin always
+Server: nginx
+Date: Sat, 23 Aug 2025 07:26:36 GMT
+Last-Modified: Wed, 20 Aug 2025 12:57:36 GMT
+Etag: W/"68a5c640-8b04c"
+Vary: Accept-Encoding
+X-Cache: HIT
+Accept-Ranges: bytes
+Strict-Transport-Security: max-age=31536000
+X-Varnish: 265351234 270930383
+Age: 417
+Content-Security-Policy: frame-ancestors 'self' *.multimediabs.com *.orange.com *.orange-business.com
+X-Xss-Protection: 1; mode=block
+
+================================================================================
+
+
+================================================================================
+TIMESTAMP: 2025-08-23 03:33:34.276
+URL: https://www.orange.com:443/themes/theme_boosted/Small_Logo_RGB.png
+--------------------------------------------------------------------------------
+REQUEST HEADERS:
+Connection: keep-alive
+Referer: https://www.orange.com/en
+Sec-Fetch-Dest: image
+Sec-Fetch-Mode: no-cors
+User-Agent: Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0
+Accept: image/avif,image/webp,image/png,image/svg+xml,image/*;q=0.8,*/*;q=0.5
+Accept-Language: en-US,en;q=0.5
+Accept-Encoding: gzip, deflate, br, zstd
+Sec-Fetch-Site: same-origin
+Priority: u=5, i
+
+================================================================================
+
+
+================================================================================
+TIMESTAMP: 2025-08-23 03:33:34.374
+URL: https://www.orange.com:443/themes/theme_boosted/Master_Logo_RGB.png
+--------------------------------------------------------------------------------
+REQUEST HEADERS:
+Sec-Fetch-Dest: image
+Sec-Fetch-Mode: no-cors
+Sec-Fetch-Site: same-origin
+User-Agent: Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0
+Accept: image/avif,image/webp,image/png,image/svg+xml,image/*;q=0.8,*/*;q=0.5
+Accept-Language: en-US,en;q=0.5
+Accept-Encoding: gzip, deflate, br, zstd
+Priority: u=5, i
+Connection: keep-alive
+Referer: https://www.orange.com/en
+
+================================================================================
+
+
+================================================================================
+TIMESTAMP: 2025-08-23 03:33:34.407
+URL: https://www.orange.com:443/themes/theme_boosted/Small_Logo_RGB.png
+--------------------------------------------------------------------------------
+REQUEST HEADERS:
+User-Agent: Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0
+Accept: image/avif,image/webp,image/png,image/svg+xml,image/*;q=0.8,*/*;q=0.5
+Accept-Language: en-US,en;q=0.5
+Sec-Fetch-Site: same-origin
+Priority: u=5, i
+Referer: https://www.orange.com/en
+Sec-Fetch-Dest: image
+Sec-Fetch-Mode: no-cors
+
+RESPONSE HEADERS:
+Content-Length: 303
+X-Varnish: 265351236 269890869
+Age: 79
+X-Frame-Options: sameorigin always
+Strict-Transport-Security: max-age=31536000
+Date: Sat, 23 Aug 2025 07:32:14 GMT
+Last-Modified: Wed, 20 Aug 2025 08:48:33 GMT
+X-Cache: HIT
+Accept-Ranges: bytes
+X-Xss-Protection: 1; mode=block
+X-Content-Type-Options: nosniff
+Server: nginx
+Etag: "68a58be1-12f"
+Via: 1.1 varnish (Varnish/6.5)
+Content-Security-Policy: frame-ancestors 'self' *.multimediabs.com *.orange.com *.orange-business.com
+Content-Type: image/png
+
+================================================================================
+
+
+================================================================================
+TIMESTAMP: 2025-08-23 03:33:34.553
+URL: https://www.orange.com:443/themes/theme_boosted/Master_Logo_RGB.png
+--------------------------------------------------------------------------------
+REQUEST HEADERS:
+Sec-Fetch-Mode: no-cors
+Sec-Fetch-Site: same-origin
+User-Agent: Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0
+Accept: image/avif,image/webp,image/png,image/svg+xml,image/*;q=0.8,*/*;q=0.5
+Accept-Language: en-US,en;q=0.5
+Priority: u=5, i
+Referer: https://www.orange.com/en
+Sec-Fetch-Dest: image
+
+RESPONSE HEADERS:
+Server: nginx
+Date: Sat, 23 Aug 2025 07:32:14 GMT
+Etag: "68a58be1-631"
+X-Cache: HIT
+Accept-Ranges: bytes
+X-Content-Type-Options: nosniff
+Last-Modified: Wed, 20 Aug 2025 08:48:33 GMT
+Content-Type: image/png
+Age: 79
+Strict-Transport-Security: max-age=31536000
+X-Frame-Options: sameorigin always
+Via: 1.1 varnish (Varnish/6.5)
+Content-Security-Policy: frame-ancestors 'self' *.multimediabs.com *.orange.com *.orange-business.com
+Content-Length: 1585
+X-Varnish: 270116199 265351043
+X-Xss-Protection: 1; mode=block
+
+================================================================================
+
+
+================================================================================
+TIMESTAMP: 2025-08-23 03:33:34.844
+URL: https://www.orange.com:443/sites/orangecom/files/js/js_TDPH4E0q8DD0Ziui5Nhpqav6wsPstM6nkne-k6xJZTQ.js?scope=footer&delta=4&language=en&theme=theme_boosted&include=eJx1kOsOwyAIhV-oK49kqEXrimKUJtvbz667tLv8gQN8ORAEB2NnGoNKMYNIVRqNFWbMlSq8VCe_QMWhwhruYyXksETY6f6R_869xk4nivT0BM8yIJ-qXjkk33kRz9Q2eVjZQ4m-xzNeNnO0hoOSwTGGBN-tfjO-w45Dbvtm2BcHoEhScS5YgpC0YCI1lbDYyeCiYiVmJqWP260kJ0VN5mV7CeVCtWa0M7xlO6rRNxXolQE
+--------------------------------------------------------------------------------
+REQUEST HEADERS:
+Connection: keep-alive
+Referer: https://www.orange.com/en
+User-Agent: Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0
+Accept-Language: en-US,en;q=0.5
+Accept-Encoding: gzip, deflate, br, zstd
+Sec-Fetch-Dest: script
+Sec-Fetch-Mode: no-cors
+Sec-Fetch-Site: same-origin
+Accept: */*
+
+================================================================================
+
+
+================================================================================
+TIMESTAMP: 2025-08-23 03:33:34.890
+URL: https://www.orange.com:443/sites/orangecom/files/js/js_TDPH4E0q8DD0Ziui5Nhpqav6wsPstM6nkne-k6xJZTQ.js?scope=footer&delta=4&language=en&theme=theme_boosted&include=eJx1kOsOwyAIhV-oK49kqEXrimKUJtvbz667tLv8gQN8ORAEB2NnGoNKMYNIVRqNFWbMlSq8VCe_QMWhwhruYyXksETY6f6R_869xk4nivT0BM8yIJ-qXjkk33kRz9Q2eVjZQ4m-xzNeNnO0hoOSwTGGBN-tfjO-w45Dbvtm2BcHoEhScS5YgpC0YCI1lbDYyeCiYiVmJqWP260kJ0VN5mV7CeVCtWa0M7xlO6rRNxXolQE
+--------------------------------------------------------------------------------
+REQUEST HEADERS:
+User-Agent: Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0
+Accept-Language: en-US,en;q=0.5
+Sec-Fetch-Dest: script
+Sec-Fetch-Mode: no-cors
+Sec-Fetch-Site: same-origin
+Accept: */*
+Referer: https://www.orange.com/en
+
+RESPONSE HEADERS:
+Last-Modified: Wed, 20 Aug 2025 12:57:36 GMT
+Vary: Accept-Encoding
+Age: 530
+Via: 1.1 varnish (Varnish/6.5)
+X-Cache: HIT
+X-Frame-Options: sameorigin always
+X-Content-Type-Options: nosniff
+Server: nginx
+Date: Sat, 23 Aug 2025 07:24:43 GMT
+Etag: W/"68a5c640-db990"
+Content-Security-Policy: frame-ancestors 'self' *.multimediabs.com *.orange.com *.orange-business.com
+Strict-Transport-Security: max-age=31536000
+X-Xss-Protection: 1; mode=block
+Content-Type: application/javascript
+X-Varnish: 269890991 269634730
+Accept-Ranges: bytes
+
+================================================================================
+
+
+================================================================================
+TIMESTAMP: 2025-08-23 03:33:35.696
+URL: https://www.orange.com:443/en/oab_epresspack/get_epresspack
+--------------------------------------------------------------------------------
+REQUEST HEADERS:
+Accept: text/html, */*; q=0.01
+Accept-Language: en-US,en;q=0.5
+X-Requested-With: XMLHttpRequest
+Connection: keep-alive
+Sec-Fetch-Dest: empty
+Sec-Fetch-Site: same-origin
+Accept-Encoding: gzip, deflate, br, zstd
+Referer: https://www.orange.com/en
+Sec-Fetch-Mode: cors
+User-Agent: Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0
+
+================================================================================
+
+
+================================================================================
+TIMESTAMP: 2025-08-23 03:33:35.756
+URL: https://www.orange.com:443/themes/theme_boosted/library/confort_plus/cookie.html?hostname=www.orange.com&origin=https://www.orange.com/en
+--------------------------------------------------------------------------------
+REQUEST HEADERS:
+Connection: keep-alive
+Upgrade-Insecure-Requests: 1
+Sec-Fetch-Mode: navigate
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8
+Accept-Encoding: gzip, deflate, br, zstd
+Referer: https://www.orange.com/en
+Sec-Fetch-Dest: iframe
+Sec-Fetch-Site: same-origin
+Priority: u=4
+User-Agent: Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0
+Accept-Language: en-US,en;q=0.5
+
+================================================================================
+
+
+================================================================================
+TIMESTAMP: 2025-08-23 03:33:35.817
+URL: https://www.orange.com:443/themes/theme_boosted/css/fonts/orange-icons.ttf?mrcqwu=
+--------------------------------------------------------------------------------
+REQUEST HEADERS:
+Accept: application/font-woff2;q=1.0,application/font-woff;q=0.9,*/*;q=0.8
+Accept-Language: en-US,en;q=0.5
+Connection: keep-alive
+Sec-Fetch-Dest: font
+Sec-Fetch-Mode: cors
+Sec-Fetch-Site: same-origin
+User-Agent: Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0
+Accept-Encoding: gzip, deflate, br, zstd
+Referer: https://www.orange.com/sites/orangecom/files/css/css_w_GuIZbeibhlPpjr4tYYL5IzMul97CKIDoCwJb3NXVA.css?delta=1&language=en&theme=theme_boosted&include=eJxtj1GOwyAMRC9Ew5GQgVHCFjDCTtXcfkmitFV3fyzP2J4HTN6FO2JS7pY_xKQoLZNCzKftPLMoogucMzWB2Ff3_6KSF7uXY1zYp4xxXR_oipP5bU5zZk_ZyDYSivUkMLqg4Aq158JNdMupziZwh419bZQn-qHngVIKLieFo1hStX-tC7NPKke41vGoeKrd1e1SBlWTbg7FD3KgpomradRp7tQWucBvZ1prW31OsiAe6RhZIo3C3b7b8ZLxl1-w1JgF
+
+================================================================================
+
+
+================================================================================
+TIMESTAMP: 2025-08-23 03:33:35.829
+URL: https://www.orange.com:443/en/oab_epresspack/get_epresspack
+--------------------------------------------------------------------------------
+REQUEST HEADERS:
+User-Agent: Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0
+Accept: text/html, */*; q=0.01
+Accept-Language: en-US,en;q=0.5
+X-Requested-With: XMLHttpRequest
+Sec-Fetch-Dest: empty
+Sec-Fetch-Site: same-origin
+Referer: https://www.orange.com/en
+Sec-Fetch-Mode: cors
+
+RESPONSE HEADERS:
+Date: Sat, 23 Aug 2025 07:28:13 GMT
+Vary: Accept-Encoding
+X-Cache: HIT
+X-Frame-Options: sameorigin always
+Server: nginx
+Content-Language: en
+Expires: Sun, 19 Nov 1978 05:00:00 GMT
+X-Varnish: 267305854 270285809
+Content-Type: text/html; charset=UTF-8
+Cache-Control: must-revalidate, no-cache, private
+Age: 322
+Via: 1.1 varnish (Varnish/6.5)
+Accept-Ranges: bytes
+Content-Security-Policy: frame-ancestors 'self' *.multimediabs.com *.orange.com *.orange-business.com
+X-Xss-Protection: 1; mode=block
+X-Content-Type-Options: nosniff
+Strict-Transport-Security: max-age=31536000
+
+================================================================================
+
+
+================================================================================
+TIMESTAMP: 2025-08-23 03:33:35.847
+URL: https://www.orange.com:443/themes/theme_boosted/library/confort_plus/cookie.html?hostname=www.orange.com&origin=https://www.orange.com/en
+--------------------------------------------------------------------------------
+REQUEST HEADERS:
+Sec-Fetch-Site: same-origin
+Priority: u=4
+User-Agent: Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0
+Accept-Language: en-US,en;q=0.5
+Upgrade-Insecure-Requests: 1
+Sec-Fetch-Mode: navigate
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8
+Referer: https://www.orange.com/en
+Sec-Fetch-Dest: iframe
+
+RESPONSE HEADERS:
+Accept-Ranges: bytes
+X-Xss-Protection: 1; mode=block
+Etag: W/"68a58be1-b48"
+Content-Type: text/html
+X-Varnish: 273662539 273733617
+Age: 855
+Content-Security-Policy: frame-ancestors 'self' *.multimediabs.com *.orange.com *.orange-business.com
+Strict-Transport-Security: max-age=31536000
+Date: Sat, 23 Aug 2025 07:19:20 GMT
+Last-Modified: Wed, 20 Aug 2025 08:48:33 GMT
+X-Cache: HIT
+X-Frame-Options: sameorigin always
+Server: nginx
+Vary: Accept-Encoding
+Via: 1.1 varnish (Varnish/6.5)
+X-Content-Type-Options: nosniff
+
+================================================================================
+
+
+================================================================================
+TIMESTAMP: 2025-08-23 03:33:35.947
+URL: https://www.orange.com:443/sites/orangecom/files/styles/crop_16_9/public/2025-06/FGC-1600x900-EN.jpg.webp?itok=NpwvoMb0
+--------------------------------------------------------------------------------
+REQUEST HEADERS:
+User-Agent: Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0
+Accept-Encoding: gzip, deflate, br, zstd
+Connection: keep-alive
+Referer: https://www.orange.com/en
+Sec-Fetch-Dest: image
+Sec-Fetch-Mode: no-cors
+Accept: image/avif,image/webp,image/png,image/svg+xml,image/*;q=0.8,*/*;q=0.5
+Accept-Language: en-US,en;q=0.5
+Sec-Fetch-Site: same-origin
+Priority: u=5, i
+
+================================================================================
+
+
+================================================================================
+TIMESTAMP: 2025-08-23 03:33:35.990
+URL: https://www.orange.com:443/themes/theme_boosted/css/fonts/orange-icons.ttf?mrcqwu=
+--------------------------------------------------------------------------------
+REQUEST HEADERS:
+Accept: application/font-woff2;q=1.0,application/font-woff;q=0.9,*/*;q=0.8
+Accept-Language: en-US,en;q=0.5
+Sec-Fetch-Dest: font
+Sec-Fetch-Mode: cors
+Sec-Fetch-Site: same-origin
+User-Agent: Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0
+Referer: https://www.orange.com/sites/orangecom/files/css/css_w_GuIZbeibhlPpjr4tYYL5IzMul97CKIDoCwJb3NXVA.css?delta=1&language=en&theme=theme_boosted&include=eJxtj1GOwyAMRC9Ew5GQgVHCFjDCTtXcfkmitFV3fyzP2J4HTN6FO2JS7pY_xKQoLZNCzKftPLMoogucMzWB2Ff3_6KSF7uXY1zYp4xxXR_oipP5bU5zZk_ZyDYSivUkMLqg4Aq158JNdMupziZwh419bZQn-qHngVIKLieFo1hStX-tC7NPKke41vGoeKrd1e1SBlWTbg7FD3KgpomradRp7tQWucBvZ1prW31OsiAe6RhZIo3C3b7b8ZLxl1-w1JgF
+
+RESPONSE HEADERS:
+Server: nginx
+Etag: W/"68a58be1-5fe18"
+Content-Type: application/octet-stream
+Vary: Accept-Encoding
+Age: 730
+Via: 1.1 varnish (Varnish/6.5)
+Content-Security-Policy: frame-ancestors 'self' *.multimediabs.com *.orange.com *.orange-business.com
+Date: Sat, 23 Aug 2025 07:21:25 GMT
+X-Cache: HIT
+X-Xss-Protection: 1; mode=block
+X-Content-Type-Options: nosniff
+Last-Modified: Wed, 20 Aug 2025 08:48:33 GMT
+X-Varnish: 267305856 269634181
+Accept-Ranges: bytes
+Strict-Transport-Security: max-age=31536000
+X-Frame-Options: sameorigin always
+
+================================================================================
+
+
+================================================================================
+TIMESTAMP: 2025-08-23 03:33:36.017
+URL: https://www.orange.com:443/sites/orangecom/files/styles/crop_16_9/public/2025-06/Technologies-quantiques-Orange.jpg.webp?itok=lIvnCqTl
+--------------------------------------------------------------------------------
+REQUEST HEADERS:
+Connection: keep-alive
+Referer: https://www.orange.com/en
+Sec-Fetch-Site: same-origin
+Accept: image/avif,image/webp,image/png,image/svg+xml,image/*;q=0.8,*/*;q=0.5
+Sec-Fetch-Dest: image
+Sec-Fetch-Mode: no-cors
+Priority: u=5, i
+User-Agent: Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0
+Accept-Language: en-US,en;q=0.5
+Accept-Encoding: gzip, deflate, br, zstd
+
+================================================================================
+
+
+================================================================================
+TIMESTAMP: 2025-08-23 03:33:36.111
+URL: https://www.orange.com:443/sites/orangecom/files/styles/crop_16_9/public/2025-05/NOW-RAI-2025.jpg.webp?itok=Q3DT4ZqC
+--------------------------------------------------------------------------------
+REQUEST HEADERS:
+Sec-Fetch-Mode: no-cors
+Sec-Fetch-Site: same-origin
+Accept-Encoding: gzip, deflate, br, zstd
+Connection: keep-alive
+Priority: u=5, i
+User-Agent: Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0
+Accept: image/avif,image/webp,image/png,image/svg+xml,image/*;q=0.8,*/*;q=0.5
+Accept-Language: en-US,en;q=0.5
+Referer: https://www.orange.com/en
+Sec-Fetch-Dest: image
+
+================================================================================
+
+
+================================================================================
+TIMESTAMP: 2025-08-23 03:33:36.144
+URL: https://www.orange.com:443/en/bourse-data
+--------------------------------------------------------------------------------
+REQUEST HEADERS:
+User-Agent: Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0
+Accept: */*
+Accept-Language: en-US,en;q=0.5
+Accept-Encoding: gzip, deflate, br, zstd
+X-Requested-With: XMLHttpRequest
+Connection: keep-alive
+Sec-Fetch-Dest: empty
+Referer: https://www.orange.com/en
+Sec-Fetch-Mode: cors
+Sec-Fetch-Site: same-origin
+
+================================================================================
+
+
+================================================================================
+TIMESTAMP: 2025-08-23 03:33:36.161
+URL: https://www.orange.com:443/sites/orangecom/files/styles/crop_16_9/public/2025-06/FGC-1600x900-EN.jpg.webp?itok=NpwvoMb0
+--------------------------------------------------------------------------------
+REQUEST HEADERS:
+Sec-Fetch-Site: same-origin
+Priority: u=5, i
+User-Agent: Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0
+Referer: https://www.orange.com/en
+Sec-Fetch-Dest: image
+Sec-Fetch-Mode: no-cors
+Accept: image/avif,image/webp,image/png,image/svg+xml,image/*;q=0.8,*/*;q=0.5
+Accept-Language: en-US,en;q=0.5
+
+RESPONSE HEADERS:
+Last-Modified: Thu, 05 Jun 2025 16:32:22 GMT
+Content-Type: image/webp
+X-Varnish: 273662540 269633873
+Via: 1.1 varnish (Varnish/6.5)
+Content-Security-Policy: frame-ancestors 'self' *.multimediabs.com *.orange.com *.orange-business.com
+X-Xss-Protection: 1; mode=block
+X-Frame-Options: sameorigin always
+Date: Sat, 23 Aug 2025 07:19:03 GMT
+Content-Length: 109694
+X-Content-Type-Options: nosniff
+Server: nginx
+Etag: "6841c696-1ac7e"
+Accept-Ranges: bytes
+Age: 872
+X-Cache: HIT
+Strict-Transport-Security: max-age=31536000
+
+================================================================================
+
+
+================================================================================
+TIMESTAMP: 2025-08-23 03:33:36.259
+URL: https://www.orange.com:443/sites/orangecom/files/2025-07/H125%20Orange%20results.jpg
+--------------------------------------------------------------------------------
+REQUEST HEADERS:
+User-Agent: Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0
+Accept: image/avif,image/webp,image/png,image/svg+xml,image/*;q=0.8,*/*;q=0.5
+Accept-Language: en-US,en;q=0.5
+Accept-Encoding: gzip, deflate, br, zstd
+Connection: keep-alive
+Referer: https://www.orange.com/en
+Sec-Fetch-Mode: no-cors
+Priority: u=4, i
+Sec-Fetch-Dest: image
+Sec-Fetch-Site: same-origin
+
+================================================================================
+
+
+================================================================================
+TIMESTAMP: 2025-08-23 03:33:36.317
+URL: https://www.orange.com:443/sites/orangecom/files/styles/crop_16_9/public/2025-06/Technologies-quantiques-Orange.jpg.webp?itok=lIvnCqTl
+--------------------------------------------------------------------------------
+REQUEST HEADERS:
+User-Agent: Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0
+Accept-Language: en-US,en;q=0.5
+Referer: https://www.orange.com/en
+Sec-Fetch-Site: same-origin
+Accept: image/avif,image/webp,image/png,image/svg+xml,image/*;q=0.8,*/*;q=0.5
+Sec-Fetch-Dest: image
+Sec-Fetch-Mode: no-cors
+Priority: u=5, i
+
+RESPONSE HEADERS:
+Date: Sat, 23 Aug 2025 07:31:28 GMT
+Age: 127
+X-Xss-Protection: 1; mode=block
+X-Frame-Options: sameorigin always
+Etag: "6880b032-d1da"
+Content-Type: image/webp
+Strict-Transport-Security: max-age=31536000
+Server: nginx
+Last-Modified: Wed, 23 Jul 2025 09:49:38 GMT
+Content-Length: 53722
+Content-Security-Policy: frame-ancestors 'self' *.multimediabs.com *.orange.com *.orange-business.com
+X-Varnish: 273662542 265350960
+Via: 1.1 varnish (Varnish/6.5)
+X-Cache: HIT
+Accept-Ranges: bytes
+X-Content-Type-Options: nosniff
+
+================================================================================
+
+
+================================================================================
+TIMESTAMP: 2025-08-23 03:33:36.493
+URL: https://www.orange.com:443/sites/orangecom/files/styles/crop_16_9/public/2025-05/NOW-RAI-2025.jpg.webp?itok=Q3DT4ZqC
+--------------------------------------------------------------------------------
+REQUEST HEADERS:
+Accept-Language: en-US,en;q=0.5
+Referer: https://www.orange.com/en
+Sec-Fetch-Dest: image
+Sec-Fetch-Mode: no-cors
+Sec-Fetch-Site: same-origin
+Priority: u=5, i
+User-Agent: Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0
+Accept: image/avif,image/webp,image/png,image/svg+xml,image/*;q=0.8,*/*;q=0.5
+
+RESPONSE HEADERS:
+Via: 1.1 varnish (Varnish/6.5)
+Content-Security-Policy: frame-ancestors 'self' *.multimediabs.com *.orange.com *.orange-business.com
+Server: nginx
+X-Cache: HIT
+X-Xss-Protection: 1; mode=block
+Date: Sat, 23 Aug 2025 07:32:54 GMT
+Last-Modified: Tue, 20 May 2025 14:13:56 GMT
+Etag: "682c8e24-8a82"
+Content-Length: 35458
+Age: 41
+Accept-Ranges: bytes
+Strict-Transport-Security: max-age=31536000
+X-Frame-Options: sameorigin always
+X-Content-Type-Options: nosniff
+Content-Type: image/webp
+X-Varnish: 269891002 270116165
+
+================================================================================
+
+
+================================================================================
+TIMESTAMP: 2025-08-23 03:33:36.647
+URL: https://www.orange.com:443/sites/orangecom/files/2025-07/H125%20Orange%20results.jpg
+--------------------------------------------------------------------------------
+REQUEST HEADERS:
+Sec-Fetch-Dest: image
+Sec-Fetch-Site: same-origin
+User-Agent: Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0
+Accept: image/avif,image/webp,image/png,image/svg+xml,image/*;q=0.8,*/*;q=0.5
+Accept-Language: en-US,en;q=0.5
+Referer: https://www.orange.com/en
+Sec-Fetch-Mode: no-cors
+Priority: u=4, i
+
+RESPONSE HEADERS:
+Content-Security-Policy: frame-ancestors 'self' *.multimediabs.com *.orange.com *.orange-business.com
+X-Content-Type-Options: nosniff
+Last-Modified: Mon, 28 Jul 2025 13:50:28 GMT
+Etag: "68878024-f1e5"
+Via: 1.1 varnish (Varnish/6.5)
+X-Cache: HIT
+Strict-Transport-Security: max-age=31536000
+X-Xss-Protection: 1; mode=block
+Content-Type: image/jpeg
+X-Varnish: 267305858 271304073
+Age: 127
+Accept-Ranges: bytes
+Date: Sat, 23 Aug 2025 07:31:28 GMT
+Content-Length: 61925
+X-Frame-Options: sameorigin always
+Server: nginx
+
+================================================================================
+
+
+================================================================================
+TIMESTAMP: 2025-08-23 03:33:36.792
+URL: https://www.orange.com:443/en/bourse-data
+--------------------------------------------------------------------------------
+REQUEST HEADERS:
+User-Agent: Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0
+Accept: */*
+Accept-Language: en-US,en;q=0.5
+X-Requested-With: XMLHttpRequest
+Sec-Fetch-Dest: empty
+Referer: https://www.orange.com/en
+Sec-Fetch-Mode: cors
+Sec-Fetch-Site: same-origin
+
+RESPONSE HEADERS:
+X-Content-Type-Options: nosniff
+Date: Sat, 23 Aug 2025 07:33:36 GMT
+Vary: Accept-Encoding
+Via: 1.1 varnish (Varnish/6.5)
+Server: nginx
+Content-Type: application/json
+Content-Language: en
+Expires: Sun, 19 Nov 1978 05:00:00 GMT
+Age: 0
+X-Cache: MISS
+Content-Security-Policy: frame-ancestors 'self' *.multimediabs.com *.orange.com *.orange-business.com
+Strict-Transport-Security: max-age=31536000
+Cache-Control: must-revalidate, no-cache, private
+Accept-Ranges: bytes
+X-Frame-Options: sameorigin always
+X-Varnish: 271406483
+X-Xss-Protection: 1; mode=block
+
+================================================================================
+
+
+================================================================================
+TIMESTAMP: 2025-08-23 03:33:36.922
+URL: https://www.orange.com:443/themes/theme_boosted/library/confort_plus/css/classic-toolbar.css
+--------------------------------------------------------------------------------
+REQUEST HEADERS:
+Accept-Language: en-US,en;q=0.5
+Connection: keep-alive
+Referer: https://www.orange.com/en
+Sec-Fetch-Dest: style
+Sec-Fetch-Mode: no-cors
+User-Agent: Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0
+Accept-Encoding: gzip, deflate, br, zstd
+Cookie: UCI42=0|0|0
+Sec-Fetch-Site: same-origin
+Priority: u=2
+Accept: text/css,*/*;q=0.1
+
+================================================================================
+
+
+================================================================================
+TIMESTAMP: 2025-08-23 03:33:36.974
+URL: https://www.orange.com:443/themes/theme_boosted/library/confort_plus/css/classic-toolbar.css
+--------------------------------------------------------------------------------
+REQUEST HEADERS:
+Sec-Fetch-Site: same-origin
+Priority: u=2
+Accept: text/css,*/*;q=0.1
+Accept-Language: en-US,en;q=0.5
+Referer: https://www.orange.com/en
+Sec-Fetch-Dest: style
+Sec-Fetch-Mode: no-cors
+User-Agent: Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0
+Cookie: UCI42=0|0|0
+
+RESPONSE HEADERS:
+Vary: Accept-Encoding
+Content-Security-Policy: frame-ancestors 'self' *.multimediabs.com *.orange.com *.orange-business.com
+Strict-Transport-Security: max-age=31536000
+X-Varnish: 273597390 269634563
+Age: 584
+X-Cache: HIT
+Accept-Ranges: bytes
+X-Xss-Protection: 1; mode=block
+X-Content-Type-Options: nosniff
+Server: nginx
+Date: Sat, 23 Aug 2025 07:23:52 GMT
+Last-Modified: Wed, 20 Aug 2025 08:48:33 GMT
+Etag: W/"68a58be1-c409"
+Via: 1.1 varnish (Varnish/6.5)
+X-Frame-Options: sameorigin always
+Content-Type: text/css
+
+================================================================================
+
+
+================================================================================
+TIMESTAMP: 2025-08-23 03:33:39.131
+URL: https://www.orange.com:443/sites/orangecom/files/styles/crop_16_9/public/2024-01/IA%20responsable%20-%20quels%20cas%20d%E2%80%99usage%20choisir%20%3F%20A%20quels%20enjeux%20se%20pre%CC%81parer%20%3F%20_3.png.webp?itok=f8lGIoFR
+--------------------------------------------------------------------------------
+REQUEST HEADERS:
+Priority: u=5, i
+User-Agent: Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0
+Accept: image/avif,image/webp,image/png,image/svg+xml,image/*;q=0.8,*/*;q=0.5
+Accept-Encoding: gzip, deflate, br, zstd
+Referer: https://www.orange.com/en
+Accept-Language: en-US,en;q=0.5
+Connection: keep-alive
+Cookie: orange_cookies_corporate=eyJ1c2VyX2lkIjoiMTk4ZDVkOGUtMzlmNy02N2EzLTk5NjktMzA2YTIyZjUyYzM5IiwiY3JlYXRlZCI6IjIwMjUtMDgtMjNUMDc6MzM6MzcuODIzWiIsInVwZGF0ZWQiOiIyMDI1LTA4LTIzVDA3OjMzOjM3LjgyM1oiLCJ2ZXJzaW9uIjpudWxsfQ==
+Sec-Fetch-Dest: image
+Sec-Fetch-Mode: no-cors
+Sec-Fetch-Site: same-origin
+
+================================================================================
+
+
+================================================================================
+TIMESTAMP: 2025-08-23 03:33:39.370
+URL: https://www.orange.com:443/sites/orangecom/files/styles/crop_16_9/public/2024-01/IA%20responsable%20-%20quels%20cas%20d%E2%80%99usage%20choisir%20%3F%20A%20quels%20enjeux%20se%20pre%CC%81parer%20%3F%20_3.png.webp?itok=f8lGIoFR
+--------------------------------------------------------------------------------
+REQUEST HEADERS:
+Cookie: orange_cookies_corporate=eyJ1c2VyX2lkIjoiMTk4ZDVkOGUtMzlmNy02N2EzLTk5NjktMzA2YTIyZjUyYzM5IiwiY3JlYXRlZCI6IjIwMjUtMDgtMjNUMDc6MzM6MzcuODIzWiIsInVwZGF0ZWQiOiIyMDI1LTA4LTIzVDA3OjMzOjM3LjgyM1oiLCJ2ZXJzaW9uIjpudWxsfQ==
+Sec-Fetch-Dest: image
+Sec-Fetch-Mode: no-cors
+Sec-Fetch-Site: same-origin
+Priority: u=5, i
+User-Agent: Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0
+Accept: image/avif,image/webp,image/png,image/svg+xml,image/*;q=0.8,*/*;q=0.5
+Referer: https://www.orange.com/en
+Accept-Language: en-US,en;q=0.5
+
+RESPONSE HEADERS:
+Last-Modified: Mon, 03 Feb 2025 08:50:25 GMT
+Etag: "67a08351-8e6a"
+X-Varnish: 273597392 267305369
+Age: 198
+X-Cache: HIT
+Accept-Ranges: bytes
+Server: nginx
+Content-Security-Policy: frame-ancestors 'self' *.multimediabs.com *.orange.com *.orange-business.com
+Strict-Transport-Security: max-age=31536000
+X-Xss-Protection: 1; mode=block
+X-Content-Type-Options: nosniff
+Date: Sat, 23 Aug 2025 07:30:20 GMT
+Via: 1.1 varnish (Varnish/6.5)
+X-Frame-Options: sameorigin always
+Content-Type: image/webp
+Content-Length: 36458
+
+================================================================================
+
+
+================================================================================
+TIMESTAMP: 2025-08-23 03:34:08.032
+URL: https://www.orange.com:443/sites/orangecom/files/styles/crop_16_9/public/2025-01/Portrait_Jeanne_MEA.jpeg.webp?itok=RhgtbMz6
+--------------------------------------------------------------------------------
+REQUEST HEADERS:
+Accept: image/avif,image/webp,image/png,image/svg+xml,image/*;q=0.8,*/*;q=0.5
+Accept-Encoding: gzip, deflate, br, zstd
+Connection: keep-alive
+Cookie: orange_cookies_corporate=eyJ1c2VyX2lkIjoiMTk4ZDVkOGUtMzlmNy02N2EzLTk5NjktMzA2YTIyZjUyYzM5IiwiY3JlYXRlZCI6IjIwMjUtMDgtMjNUMDc6MzM6MzcuODIzWiIsInVwZGF0ZWQiOiIyMDI1LTA4LTIzVDA3OjM0OjA1LjM3N1oiLCJ2ZW5kb3JzIjp7ImRpc2FibGVkIjpbImM6Z29vZ2xlZmxvLXBMZGJjMkN0IiwiYzp1c2FiaWxsYS1yeThVSnpOZiIsImM6Y29va2llc3RlLThRN1FZS3BFIiwiYzpnb29nbGVhbmEteUI5YVZ6ODQiLCJjOm9yYW5nZXBsbC10ZHFONG04RCJdfSwicHVycG9zZXMiOnsiZGlzYWJsZWQiOlsiYW5hbGl0eWNzLTRHWW0zcEJDIiwicmV0b3VydXRpLW42QmhwS2NIIiwiZGlnaXRhbGFjLWkyUmQ3QUduIl19LCJ2ZXJzaW9uIjoyfQ==; euconsent-v2=CQWmi0AQWmi0AAHABBENB4FgAAAAAAAAAAqIAAAAAAAA.YAAAAAAAAAAA
+Sec-Fetch-Dest: image
+Sec-Fetch-Mode: no-cors
+User-Agent: Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0
+Accept-Language: en-US,en;q=0.5
+Referer: https://www.orange.com/en
+Sec-Fetch-Site: same-origin
+Priority: u=5, i
+
+================================================================================
+
+
+================================================================================
+TIMESTAMP: 2025-08-23 03:34:08.487
+URL: https://www.orange.com:443/sites/orangecom/files/styles/crop_16_9/public/2025-01/Portrait_Jeanne_MEA.jpeg.webp?itok=RhgtbMz6
+--------------------------------------------------------------------------------
+REQUEST HEADERS:
+Accept: image/avif,image/webp,image/png,image/svg+xml,image/*;q=0.8,*/*;q=0.5
+Cookie: orange_cookies_corporate=eyJ1c2VyX2lkIjoiMTk4ZDVkOGUtMzlmNy02N2EzLTk5NjktMzA2YTIyZjUyYzM5IiwiY3JlYXRlZCI6IjIwMjUtMDgtMjNUMDc6MzM6MzcuODIzWiIsInVwZGF0ZWQiOiIyMDI1LTA4LTIzVDA3OjM0OjA1LjM3N1oiLCJ2ZW5kb3JzIjp7ImRpc2FibGVkIjpbImM6Z29vZ2xlZmxvLXBMZGJjMkN0IiwiYzp1c2FiaWxsYS1yeThVSnpOZiIsImM6Y29va2llc3RlLThRN1FZS3BFIiwiYzpnb29nbGVhbmEteUI5YVZ6ODQiLCJjOm9yYW5nZXBsbC10ZHFONG04RCJdfSwicHVycG9zZXMiOnsiZGlzYWJsZWQiOlsiYW5hbGl0eWNzLTRHWW0zcEJDIiwicmV0b3VydXRpLW42QmhwS2NIIiwiZGlnaXRhbGFjLWkyUmQ3QUduIl19LCJ2ZXJzaW9uIjoyfQ==; euconsent-v2=CQWmi0AQWmi0AAHABBENB4FgAAAAAAAAAAqIAAAAAAAA.YAAAAAAAAAAA
+Sec-Fetch-Dest: image
+Sec-Fetch-Mode: no-cors
+User-Agent: Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0
+Accept-Language: en-US,en;q=0.5
+Referer: https://www.orange.com/en
+Sec-Fetch-Site: same-origin
+Priority: u=5, i
+
+RESPONSE HEADERS:
+Server: nginx
+Last-Modified: Sun, 25 May 2025 23:19:56 GMT
+Strict-Transport-Security: max-age=31536000
+Content-Length: 52318
+X-Cache: HIT
+Accept-Ranges: bytes
+X-Content-Type-Options: nosniff
+Etag: "6833a59c-cc5e"
+X-Varnish: 273493054 271005043
+Age: 55
+Via: 1.1 varnish (Varnish/6.5)
+Content-Security-Policy: frame-ancestors 'self' *.multimediabs.com *.orange.com *.orange-business.com
+X-Xss-Protection: 1; mode=block
+X-Frame-Options: sameorigin always
+Date: Sat, 23 Aug 2025 07:33:12 GMT
+Content-Type: image/webp
+
+================================================================================
+

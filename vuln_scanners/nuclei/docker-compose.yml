@@ -1,0 +1,9 @@
+version: "3.9"
+services:
+  nuclei:
+    build: .
+    image: redstorm/nuclei
+    volumes:
+      - ./reports:/app/reports
+      - ./templates:/app/templates   # persist templates on host
+    command: ["example.com"]
